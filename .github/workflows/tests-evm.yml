@@ -46,7 +46,7 @@ jobs:
           ref: 72d1dace20c8fea4c2404383cc422299b26f1961
           path: evm-test-suite
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
 
@@ -85,7 +85,7 @@ jobs:
 
       - name: Collect tests results
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: evm-test-suite-${{ github.sha }}
           path: evm-test-suite/test-logs/matter-labs-tests.log
